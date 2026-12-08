@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f9dce9" />
+  <title>A Little World for Goyounjung ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="confetti-layer" aria-hidden="true"></div>
+
+  <!-- HALAMAN PASSWORD / PEMBUKA -->
+  <main>
+    <section id="gate" class="screen active">
+      <div class="gate-card glass">
+        <div class="eyebrow">A LITTLE SURPRISE, JUST FOR YOU</div>
+        <div class="big-icon floating">🎀</div>
+        <h1 class="script-title">Hello, Goyounjung!</h1>
+        <p class="lead">Ada dunia kecil yang aku siapkan khusus buat kamu.<br>Masuk dulu, ya, pretty girl. ♡</p>
+        <div class="question-box">
+          <label for="secret-answer">Pertanyaan kecil: siapa birthday girl paling gemes?</label>
+          <input id="secret-answer" type="text" placeholder="Tulis jawabanmu di sini..." autocomplete="off">
+          <p id="gate-error" class="error" aria-live="polite"></p>
+        </div>
+        <button id="enter-button" class="button button-primary">Buka hadiah kecilmu ♡</button>
+        <p class="tiny-note">Psst... jawabannya ada di namamu sendiri.</p>
+      </div>
+    </section>
+
+    <!-- HALAMAN UTAMA -->
+    <section id="home" class="screen">
+      <header class="topbar">
+        <span class="brand">a little world for goyounjung ♡</span>
+        <button class="music-toggle" id="music-toggle" title="Putar atau hentikan musik">♫ <span id="music-label">Musik</span></button>
+      </header>
+      <div class="hero">
+        <div class="eyebrow">TODAY IS ALL ABOUT YOU</div>
+        <h1 class="script-title hero-title">Choose the Surprise</h1>
+        <p class="lead">Pilih satu, birthday girl. Semuanya dibuat dengan banyak cinta untuk kamu. 💗</p>
+        <div class="tiny-hearts">♡　✧　♡　✧　♡</div>
+      </div>
+      <div class="surprise-grid">
+        <button class="surprise-card" data-open="letter">
+          <span class="card-icon">💌</span><strong>A Little Letter</strong><small>Ada pesan dari hatiku</small>
+        </button>
+        <button class="surprise-card" data-open="memories">
+          <span class="card-icon">📸</span><strong>Our Little Memories</strong><small>Potongan cerita kita</small>
+        </button>
+        <button class="surprise-card" data-open="songs">
+          <span class="card-icon">🎧</span><strong>Songs for You</strong><small>Lagu yang mengingatkanku padamu</small>
+        </button>
+        <button class="surprise-card" data-open="cake">
+          <span class="card-icon">🎂</span><strong>Make a Wish</strong><small>Kejutan terakhir menunggumu</small>
+        </button>
+      </div>
+      <p class="home-footer script-title">You make ordinary days feel special. ♡</p>
+    </section>
+
+    <!-- SURAT -->
+    <section id="letter" class="screen sub-screen">
+      <button class="back-button" data-back>← Kembali ke kejutan</button>
+      <div class="section-heading"><span class="section-icon">💌</span><div class="eyebrow">A MESSAGE FROM MY HEART</div><h2 class="script-title">A Little Letter for You</h2></div>
+      <article class="letter-paper">
+        <div class="letter-decoration">♡　✿　♡</div>
+        <h3>Untuk Goyounjung tersayang,</h3>
+        <p>Hiiii, Goyounjung! Happy birthday, pretty girl! 🎀</p>
+        <p>Hari ini adalah hari spesial karena seseorang yang begitu manis dan berharga sedang bertambah usia. Aku harap kamu bisa menjalani hari ini dengan senyum paling lebar, hati yang tenang, dan banyak hal kecil yang bikin kamu bahagia.</p>
+        <p>Terima kasih sudah hadir dan membawa warna dalam hari-hariku. Terima kasih untuk cerita-cerita random kamu, tawa kamu, tingkah lucu kamu, dan semua hal sederhana yang mungkin buat kamu biasa saja, tapi selalu berhasil jadi hal yang aku ingat.</p>
+        <p>Di umur yang baru ini, semoga satu per satu keinginanmu menemukan jalannya. Semoga langkahmu selalu dimudahkan, hal-hal baik datang menghampiri, dan kamu selalu dikelilingi orang-orang yang tulus menyayangimu. Kalau suatu hari dunia terasa melelahkan, semoga kamu ingat bahwa kamu nggak harus selalu kuat setiap waktu. Istirahatlah, tarik napas, lalu coba lagi pelan-pelan.</p>
+        <p>Jangan pernah meragukan betapa berharganya dirimu, ya. Kamu pantas mendapatkan kebahagiaan, kasih sayang, dan semua hal baik yang selama ini kamu doakan.</p>
+        <p>Aku mungkin nggak selalu punya kata-kata paling indah, tapi aku akan selalu berusaha menunjukkan kalau kehadiranmu berarti. Semoga aku masih bisa ikut merayakan banyak ulang tahunmu berikutnya, menemani cerita-cerita kecilmu, dan menjadi salah satu alasan kamu tersenyum.</p>
+        <p>Once again, happy birthday, Goyounjung. Tetap jadi Goyounjung yang lucu, manis, dan apa adanya. Jangan lupa bahagia, jangan lupa makan, dan jangan lupa kalau kamu disayang. 💗</p>
+        <p class="letter-sign">With all my love,<br><span class="script-title">someone who adores you ♡</span></p>
+      </article>
+    </section>
+
+    <!-- GALERI -->
+    <section id="memories" class="screen sub-screen">
+      <button class="back-button" data-back>← Kembali ke kejutan</button>
+      <div class="section-heading"><span class="section-icon">📸</span><div class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</div><h2 class="script-title">Our Little Memories</h2>
+        <p class="lead">Beberapa momen mungkin sederhana, tapi jadi istimewa karena ada kamu.</p>
+      </div>
+      <div class="memory-intro glass">
+        <p>Kalau suatu hari kita lupa detail kecil dari hari-hari ini, semoga foto-foto ini bisa membantu kita mengingat betapa menyenangkannya pernah ada di momen yang sama. ♡</p>
+      </div>
+      <div id="photo-gallery" class="photo-gallery">
+        <figure class="polaroid"><img src="assets/photos/foto1.jpg" alt="Kenangan pertama" onerror="this.closest('figure').classList.add('photo-missing')"><figcaption>one of my favorite days ♡</figcaption></figure>
+        <figure class="polaroid"><img src="assets/photos/foto2.jpg" alt="Kenangan kedua" onerror="this.closest('figure').classList.add('photo-missing')"><figcaption>your pretty smile</figcaption></figure>
+        <figure class="polaroid"><img src="assets/photos/foto3.jpg" alt="Kenangan ketiga" onerror="this.closest('figure').classList.add('photo-missing')"><figcaption>little moments with you</figcaption></figure>
+        <figure class="polaroid"><img src="assets/photos/foto4.jpg" alt="Kenangan keempat" onerror="this.closest('figure').classList.add('photo-missing')"><figcaption>more memories to come</figcaption></figure>
+      </div>
+      <div class="memory-ending script-title">And this is only the beginning... ♡</div>
+    </section>
+
+    <!-- MUSIK -->
+    <section id="songs" class="screen sub-screen">
+      <button class="back-button" data-back>← Kembali ke kejutan</button>
+      <div class="section-heading"><span class="section-icon">🎧</span><div class="eyebrow">A SOUNDTRACK FOR YOU</div><h2 class="script-title">Songs for Goyounjung</h2><p class="lead">Karena beberapa perasaan lebih mudah disampaikan lewat lagu.</p></div>
+      <div class="music-card glass">
+        <div class="vinyl" id="vinyl"><div class="vinyl-label">♡</div></div>
+        <h3 id="now-playing">A song for my favorite girl</h3>
+        <div id="youtube-player" class="youtube-player hidden">
+          <iframe id="youtube-frame" title="YouTube music player" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="song-list" id="song-list"></div>
+        
+      </div>
+    </section>
+
+    <!-- KUE / PESAN RAHASIA -->
+    <section id="cake" class="screen sub-screen">
+      <button class="back-button" data-back>← Kembali ke kejutan</button>
+      <div class="section-heading"><div class="eyebrow">ONE LAST LITTLE SURPRISE</div><h2 class="script-title">Make a Wish, Goyounjung!</h2><p class="lead">Pejamkan mata, pikirkan satu harapan, lalu tiup lilinnya. ✨</p></div>
+      <div class="cake-card glass">
+        <div class="cake-scene">
+          <div class="flames" id="flames"><span>🔥</span><span>🔥</span><span>🔥</span></div>
+          <div class="candles"><i></i><i></i><i></i></div>
+          <div class="cake-top"></div><div class="cake-body"><div class="icing"></div><div class="cake-dots">✿　♡　✿</div></div>
+          <div class="cake-plate"></div>
+        </div>
+        <h3 class="script-title cake-title">Happy Birthday, Goyounjung!</h3>
+        <p id="wish-instruction">Make a wish, birthday girl. You deserve all the happiness in the world. ♡</p>
+        <button id="blow-button" class="button button-primary">Tiup lilinnya! 💨</button>
+        <div id="secret-message" class="secret-message hidden">
+          <div class="secret-heart">💗</div>
+          <h3 class="script-title">A little secret for you...</h3>
+          <p>Goyounjung, kalau aku boleh punya satu harapan untuk hari spesialmu, aku ingin kamu selalu punya alasan untuk tersenyum. Aku ingin kamu bertemu banyak hal baik, meraih hal-hal yang kamu impikan, dan tetap percaya bahwa dirimu luar biasa.</p>
+          <p>Dan satu hal lagi: di antara banyak hal indah di dunia ini, aku bersyukur bisa mengenal kamu. Terima kasih sudah menjadi kamu. Semoga cerita kita masih punya banyak halaman untuk ditulis bersama.</p>
+          <p class="script-title secret-sign">You are loved, more than you know. ♡</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">made with a whole lot of love for goyounjung ♡</footer>
+  <audio id="background-music" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
